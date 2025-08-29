@@ -1,0 +1,91 @@
+✋ Hand Gesture Recognition (Real-Time with Webcam)
+
+
+A Deep Learning-based Hand Gesture Recognition System built from scratch using Convolutional Neural Networks (CNNs).
+The model is trained on the LeapGestRecog dataset
+ and supports real-time gesture prediction via webcam.
+
+📌 Features
+
+Train a CNN on Kaggle’s LeapGestRecog dataset
+
+Perform real-time gesture prediction with webcam
+
+Display predicted gesture directly on the video feed
+
+Easy-to-use modular structure (train + inference separately)
+
+
+⚙️ Setup Instructions
+1️⃣ Create Virtual Environment
+python -m venv venv
+
+
+Activate it:
+
+Windows (PowerShell)
+
+venv\Scripts\activate
+
+
+Linux/Mac
+
+source venv/bin/activate
+
+2️⃣ Install Dependencies
+pip install -r requirements.txt
+
+3️⃣ Download Dataset
+
+Get dataset from: LeapGestRecog
+
+Extract it into:
+
+gesture-recognition/dataset/leapGestRecog/
+
+🚀 Usage
+🔹 Train the Model
+python train_model.py
+
+
+➡️ This will:
+
+Train the CNN model
+
+Save model as gesture_model.h5
+
+Save gesture labels in labels.txt
+
+🔹 Run Real-Time Prediction
+python predict_webcam.py
+
+
+➡️ This will:
+
+Open webcam feed
+
+Predict gestures live
+
+Display result as text overlay
+
+Press Q to exit
+
+📊 Model Overview
+
+Input: Grayscale images (64×64)
+
+Model: Convolutional Neural Network (CNN)
+
+Frameworks: TensorFlow/Keras, OpenCV
+
+Output: Multi-class gesture classification
+
+📌 Future Work
+
+🔹 Add hand detection (e.g., with MediaPipe Hands) for better accuracy
+
+🔹 Extend dataset with more gestures
+
+🔹 Deploy as a web app (Flask/Streamlit)
+
+🔹 Optimize for mobile with TensorFlow Lite
